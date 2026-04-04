@@ -1,0 +1,31 @@
+@import "tailwindcss";
+/* BACKGROUND MOVING OBJECTS ANIMATION */
+@keyframes floatUp {
+  0% { transform: translateY(110vh) rotate(0deg) scale(0.8); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(-20vh) rotate(360deg) scale(1.2); opacity: 0; }
+}
+
+.moving-obj {
+  position: absolute;
+  bottom: -20%;
+  background: rgba(184, 227, 233, 0.15); /* Ice Blue with transparency */
+  backdrop-filter: blur(8px); /* Strong glass blur */
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(184, 227, 233, 0.5); /* Brighter border */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+  animation: floatUp linear infinite;
+}
+
+/* Individual object sizes, positions, and speeds */
+.obj-1 { left: 5%; width: 80px; height: 80px; animation-duration: 18s; animation-delay: 0s; }
+.obj-2 { left: 20%; width: 120px; height: 120px; animation-duration: 25s; animation-delay: 2s; border-radius: 50%; }
+.obj-3 { left: 35%; width: 60px; height: 60px; animation-duration: 15s; animation-delay: 5s; }
+.obj-4 { left: 55%; width: 90px; height: 90px; animation-duration: 22s; animation-delay: 1s; }
+.obj-5 { left: 70%; width: 140px; height: 140px; animation-duration: 28s; animation-delay: 6s; border-radius: 50%; }
+.obj-6 { left: 85%; width: 70px; height: 70px; animation-duration: 19s; animation-delay: 3s; }
+.obj-7 { left: 15%; width: 100px; height: 100px; animation-duration: 24s; animation-delay: 8s; border-radius: 50%; }
+.obj-8 { left: 45%; width: 50px; height: 50px; animation-duration: 16s; animation-delay: 10s; }
+.obj-9 { left: 65%; width: 110px; height: 110px; animation-duration: 26s; animation-delay: 4s; }
+.obj-10 { left: 90%; width: 65px; height: 65px; animation-duration: 20s; animation-delay: 12s; border-radius: 50%; }
