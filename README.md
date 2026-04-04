@@ -1,16 +1,42 @@
-# React + Vite
+# 🎓 ExamAI - Precision Study Analytics
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🚀 Project Overview
+ExamAI is an intelligent, automated educational gap-finder. Instead of just giving students a final score, it analyzes evaluated answer sheets (Images/PDFs/CSVs) to pinpoint specific conceptual weaknesses and generates a personalized 48-hour action plan. 
 
-Currently, two official plugins are available:
+**🔗 Live Demo:** [ExamAI on Hugging Face](https://pradeepa28-exam-ai-analyzer.hf.space)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🛠️ Vibe Coding Ecosystem (>5 GenAI Tools Used)
+To accelerate development, ensure high code quality, and deploy seamlessly, we utilized a modern AI-driven workflow:
+1. **Google Gemini 2.5 Flash:** Core Backend AI Engine used for deep context analysis and structured JSON generation.
+2. **ChatGPT (GPT-4o):** Acted as an AI pair programmer for React component structuring and state management.
+3. **Claude 3.5 Sonnet:** Utilized for debugging complex Vite build issues and Firebase logic integration.
+4. **v0 by Vercel:** Prototyped the initial Glassmorphism-inspired UI/UX design and Tailwind CSS layout.
+5. **Hugging Face Spaces:** Handled seamless, zero-config cloud deployment for the live web application.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ⚙️ Core Features & Production Add-Ons
+Based on the prototype, we integrated the following add-on features for a fully working production solution:
+* **AI Diagnostics Engine:** Extracts text, identifies weak concepts, and explains the logical errors.
+* **Add-on 1: Secure Authentication:** Multi-user login system using **Firebase Authentication**.
+* **Add-on 2: Revision History Tracker:** Cloud database using **Firebase Firestore** to save past test results and track student progress over time.
+* **Smart UI/UX:** Responsive, interactive dashboard with animated transitions.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🏗️ Technical Workflow & Architecture
+1. **Data Ingestion:** User uploads a graded paper (Image/Document).
+2. **Preprocessing:** The app reads the file and prepares it for API transmission.
+3. **AI Processing:** Gemini API analyzes the context, identifying correct answers vs. student mistakes.
+4. **Insight Generation:** The backend formats the data into Weak Concepts, Diagnostic Breakdown, and an Action Plan.
+5. **Data Persistence:** Results are pushed to Firebase to maintain the user's learning streak and history.
+
+---
+
+## 💻 Tech Stack
+* **Frontend:** React.js, Vite, Tailwind CSS
+* **Backend/Database:** Firebase Auth, Cloud Firestore
+* **AI Core:** Google Gemini API
+* **Deployment:** Hugging Face Spaces
