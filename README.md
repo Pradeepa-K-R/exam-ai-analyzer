@@ -3,7 +3,9 @@
 ## 🚀 Project Overview
 ExamAI is an intelligent, automated educational gap-finder. Instead of just giving students a final score, it analyzes evaluated answer sheets (Images/PDFs/CSVs) to pinpoint specific conceptual weaknesses and generates a personalized 48-hour action plan. 
 
-**🔗 Live Demo:** [ExamAI on Hugging Face](https://pradeepa28-exam-ai-analyzer.hf.space)
+**🔗 Original hosted demo:** [ExamAI on Hugging Face](https://pradeepa28-exam-ai-analyzer.hf.space)
+
+> Deployment status: the original hosted URL could not be verified during the latest review. Run locally using the repository's Vite setup; do not upload real student answer sheets to a demonstration instance.
 
 ---
 
